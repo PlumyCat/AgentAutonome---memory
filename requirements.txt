@@ -1,0 +1,25 @@
+# DO NOT include azure-functions-worker in this file
+# The Python Worker is managed by Azure Functions platform
+# Manually managing azure-functions-worker may cause unexpected issues
+
+azure-cosmos
+azure-functions
+azure-identity
+azure-ai-inference
+beautifulsoup4
+markdown2
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-text-splitters
+langdetect
+numpy
+openai
+pandas
+pydantic
+requests
+scipy
+tenacity
+tiktoken
+urllib3

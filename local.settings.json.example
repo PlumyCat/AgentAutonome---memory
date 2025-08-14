@@ -1,0 +1,22 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    
+    "AZURE_OPENAI_ENGINE_GPT4OMINI": "gpt-4o-mini",
+    "AZURE_OPENAI_ENGINE_GPT4O": "gpt-4o",
+    "AZURE_OPENAI_EMBEDDING_ENGINE": "text-embedding-ada-002",
+    "AZURE_OPENAI_EMBEDDING_ENGINE_VERSION": "2023-05-15",
+    "AZURE_OPENAI_ENDPOINT_FR": "https://your-openai-endpoint.openai.azure.com",
+    "AZURE_OPENAI_API_KEY_FR": "your-openai-api-key",
+    "AZURE_OPENAI_VERSION": "2025-01-01-preview",
+    
+    "COSMOSDB_URL": "https://your-cosmos-account.documents.azure.com:443/",
+    "COSMOSDB_KEY": "your-cosmos-key",
+    "COSMOSDB_DATABASE": "BDD_DocSearch",
+    "COSMOS_DB_DATABASE_NAME": "memories",
+    
+    "MODEL_NAME": "Assistant IA"
+  }
+} 
